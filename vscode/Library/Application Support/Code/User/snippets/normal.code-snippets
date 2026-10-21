@@ -1,0 +1,21 @@
+{
+	"": {
+		"prefix": "nor",
+		"body": [
+		  "//Bismillahir Rahmanir Rahim",
+		  "#include<bits/stdc++.h>",
+		  "using namespace std;",
+		  "#define fasterIO         ios::sync_with_stdio(0); cin.tie(0);",
+		  "",
+		  "",
+		  "int main()",
+		  "{",
+		  "  ",
+		  "",
+		  "  return 0;",
+		  "}",
+		  ""
+		],
+		"description": ""
+	  }
+}

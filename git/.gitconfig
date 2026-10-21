@@ -1,0 +1,13 @@
+[user]
+  name = farabi-iw
+  email = farabi@innovationwithin.com
+
+[push]
+  autoSetupRemote = true
+
+[includeIf "gitdir:~/Work/"]
+  path = ~/.gitconfig-work
+
+[includeIf "gitdir:~/Personal/"]
+  path = ~/.gitconfig-personal
+

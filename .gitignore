@@ -1,0 +1,13 @@
+.DS_Store
+
+# Never commit credentials
+*.pem
+*.key
+id_*
+.ssh/*
+!.ssh/config
+hosts.yml
+rclone.conf
+.pgpass
+.env
+*.local

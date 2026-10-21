@@ -1,0 +1,7 @@
+{
+	"Console Log Shortcut": {
+	  "prefix": "clg",
+	  "body": "console.log($1);",
+	  "description": "Shortcut for console.log()"
+	}
+  }

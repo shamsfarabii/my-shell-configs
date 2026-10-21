@@ -1,0 +1,13 @@
+# Apps
+ctrl + alt - c : open -a "Cursor"
+ctrl + alt - s : open -a "Slack"
+ctrl + alt - l : open -a "Linear"
+ctrl + alt - b : open -a "Google Chrome"
+ctrl + alt - d : open -a "Discord"
+ctrl + alt - t : open -a "Iterm"
+
+# Yabai
+ctrl + alt - q : yabai --stop-service
+ctrl + alt - s : yabai --start-service
+ctrl + alt - r : yabai --restart-service
+

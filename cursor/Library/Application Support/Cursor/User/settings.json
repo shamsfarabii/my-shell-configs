@@ -1,0 +1,145 @@
+{
+    "workbench.colorTheme": "One Dark Pro Darker",
+    "editor.minimap.enabled": false,
+    "[css]": {
+        "editor.defaultFormatter": "vscode.css-language-features"
+    },
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "editor.fontWeight": "normal",
+    "editor.fontFamily": "Fira Code",
+    "editor.fontLigatures": true,
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "liveServer.settings.donotVerifyTags": true,
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "explorer.confirmDelete": false,
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "git.openRepositoryInParentFolders": "never",
+    "cSpell.userWords": [
+        "fastapi",
+        "Isha",
+        "Makruh",
+        "Signup"
+    ],
+    "diffEditor.ignoreTrimWhitespace": false,
+    "prettier.enable": false,
+    "prettier.embeddedLanguageFormatting": "off",
+    "terminal.integrated.enableMultiLinePasteWarning": false,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "svelte.enable-ts-plugin": true,
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "update.showReleaseNotes": false,
+    "workbench.startupEditor": "none",
+    "git.autofetch": true,
+    "terminal.integrated.fontFamily": "MesloLGS NF",
+    "githubPullRequests.createOnPublishBranch": "never",
+    "github.copilot.editor.enableAutoCompletions": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "githubPullRequests.pullBranch": "never",
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [],
+        "editor.selectionHighlight": false,
+        "editor.suggestSelection": "first",
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "editor.codeActionsOnSave": [
+        "source.organizeImports"
+    ],
+    "[typescript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "explorer.confirmDragAndDrop": false,
+    "sherlock.userId": "773cca9c-da52-43d1-8d8f-be29e5c6dd2e",
+    "[svelte]": {
+        "editor.defaultFormatter": "svelte.svelte-vscode"
+    },
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.dart": "default"
+    },
+    "redhat.telemetry.enabled": false,
+    "workbench.iconTheme": "vscode-icons",
+    "git.enableSmartCommit": true,
+    "files.trimTrailingWhitespaceInRegexAndStrings": false,
+    "stripe.enableIntegrationGuides": true,
+    "cSpell.enabledNotifications": {
+        "Average Word Length too Long": false,
+        "Lines too Long": false,
+        "Maximum Word Length Exceeded": false
+    },
+    "terminal.integrated.env.osx": {},
+    "console-ninja.featureSet": "Community",
+    "extensions.ignoreRecommendations": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "cpp": false
+    },
+    "github.copilot.advanced": {},
+    "terminal.explorerKind": "external",
+    "terminal.external.osxExec": "iTerm.app",
+    "[php]": {
+        "editor.defaultFormatter": "bmewburn.vscode-intelephense-client"
+    },
+    "files.autoSave": "onFocusChange",
+    "editor.wordWrap": "on",
+    "cursor.cpp.disabledLanguages": [
+        "plaintext",
+        "markdown",
+        "scminput",
+        "cpp"
+    ],
+    "workbench.preferredDarkColorTheme": "One Dark Pro Night Flat",
+    "editor.fontSize": 16,
+    "explorer.fileNesting.patterns": {
+        "*.ts": "${capture}.js",
+        "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+        "*.jsx": "${capture}.js",
+        "*.tsx": "${capture}.ts",
+        "tsconfig.json": "tsconfig.*.json",
+        "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
+        "pubspec.yaml": "pubspec.lock,pubspec_overrides.yaml,.packages,.flutter-plugins,.flutter-plugins-dependencies,.metadata",
+        "*.dart": "${capture}.g.dart",
+        "*.sqlite": "${capture}.${extname}-*",
+        "*.db": "${capture}.${extname}-*",
+        "*.sqlite3": "${capture}.${extname}-*",
+        "*.db3": "${capture}.${extname}-*",
+        "*.sdb": "${capture}.${extname}-*",
+        "*.s3db": "${capture}.${extname}-*"
+    },
+    "cursor.composer.queueMessageDefaultBehavior": "steer",
+    "accessibility.signals.chatRequestSent": {
+        "sound": "on",
+        "announcement": "auto"
+    },
+    "accessibility.signals.chatResponseReceived": {
+        "sound": "on"
+    },
+    "accessibility.signals.progress": {
+        "sound": "on",
+        "announcement": "auto"
+    },
+    "accessibility.signals.taskCompleted": {
+        "sound": "on",
+        "announcement": "auto"
+    },
+    "accessibility.signals.voiceRecordingStarted": {
+        "sound": "auto"
+    },
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.hideOnboarding": true
+}
