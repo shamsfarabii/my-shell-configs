@@ -28,7 +28,7 @@ Then open a new terminal window. Done.
 
 ## How it works (in plain words)
 
-1. **Every config file is stored in this repo**, sorted into one folder per tool (`zsh`, `nvim`, `git`, …).
+1. **Every config file is stored in this repo**, sorted into one folder per tool (`zsh`, `nvim`, …).
 2. **Inside each folder, files are laid out exactly as they sit in your home folder (`~`).**
    For example:
 
@@ -58,7 +58,6 @@ Nothing gets lost: if a file already exists, the script moves it to
 | `fastfetch` | The system-info welcome screen in iTerm2                |
 | `tmux`      | Terminal multiplexer (mouse, Vim-style pane moves)      |
 | `nvim`      | Neovim (based on NvChad)                                |
-| `git`       | Git name/email; switches work vs. personal automatically |
 | `gh`        | GitHub CLI preferences                                  |
 | `ssh`       | SSH shortcuts like `ssh fedora-home` (no keys!)         |
 | `claude`    | Claude Code settings                                    |
