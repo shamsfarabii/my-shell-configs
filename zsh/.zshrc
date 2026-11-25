@@ -53,8 +53,6 @@ source $ZSH/oh-my-zsh.sh
 # (Removed) p10k config sourcing
 # [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
-export ZSH_HIGHLIGHT_HIGHLIGHTERS_DIR=/opt/homebrew/share/zsh-syntax-highlighting/highlighters
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
